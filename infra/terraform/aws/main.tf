@@ -51,7 +51,7 @@ resource "aws_instance" "velox" {
     curl -SL "https://github.com/docker/compose/releases/latest/download/docker-compose-linux-aarch64" \
       -o /usr/local/bin/docker-compose && chmod +x /usr/local/bin/docker-compose
 
-    git clone https://github.com/YOUR_USERNAME/velox /opt/velox
+    git clone https://github.com/vtbatar-dotcom/velox /opt/velox
     cd /opt/velox
 
     pip3 install huggingface_hub --break-system-packages 2>/dev/null || true
