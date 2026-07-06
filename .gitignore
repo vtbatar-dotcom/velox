@@ -1,0 +1,24 @@
+# Models (download separately)
+models/*.gguf
+models/.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+.next/
+
+# Terraform state
+infra/terraform/aws/.terraform/
+infra/terraform/aws/*.tfstate
+infra/terraform/aws/*.tfstate.backup
+
+# Env
+.env
+.env.local
+
+# Benchmarks output
+benchmarks/results.json
